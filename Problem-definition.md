@@ -32,6 +32,7 @@
 |2|Semi automatic toy|
 |3|Toy should be user friendly|
 |4|Toy should be portable|
+|5|The toy must not only be a sorce of entertainment but also stimulate some creativity in child|
 
 ### **Problem definition version 1.1 :-**
  **Design an interactive toy which is user friendly , portable and light weight. It must be designed in such** 
@@ -40,7 +41,17 @@
 ## 1.4 Identify constraints
 |sl no.|constraints|
 |------|-----------|
+|1|The toy should weigh less|
+|2|Dimensions should be 2 cubic feet|
+|3|The toy shouldnt have any sharp edges|
+|4|The cost of the must not exceed 2000|
+|5|The battery used must be efficient|
+|6|The material used for should not be toxic|
+|7|The battery should give a backup of at least 3-4 hours|
+
 ### Problem definition version 1.2 :-
+ Design an interactive toy which is user friendly , portable and light weight. It must be designed in such 
+ a way that it should be semi automatic and also have a rechargeable battery for its efficient use.The volume of the toy must be within 2 cubic feet. It must work at least for 3-4 hours. The cost must also not exceed 2000 rupees. 
 
 
 ## 1.5 Establish Functions
