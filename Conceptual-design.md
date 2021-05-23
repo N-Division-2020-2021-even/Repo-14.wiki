@@ -1,4 +1,4 @@
-      
+
 
 |SI. NO| Functions from User's perspective| Functions from Designer's perspective|
 |--------|---------------------------------------------|-----------------------------------------------------|
@@ -32,5 +32,8 @@
 |1.|glow in dark|zinc sulphide|strontium aluminate| radium belt|radium tapes| stickers|
 |2.|sing and dance |speaker|Specified leg and arm joint;
 |3.|alert user |battery|led light|
-|4.|voice recognition|aurdino| bluetooth|
-  
+|4.|voice recognition|aurdino|bluetooth|
+
+
+FUNCTION TREE
+https://photos.app.goo.gl/sUFHTttTKSGkvWLy9
