@@ -1,12 +1,11 @@
       
 
-|SI. NO| Functions from Designer's perspective| Functions from User's perspective|
+|SI. NO| Functions from User's perspective| Functions from Designer's perspective|
 |--------|---------------------------------------------|-----------------------------------------------------|
-|1.|  It should have buttons such that if we press it once then it must stat start to sing and if we press it twice then it must sing another song     |It must sing song|
-|2.|       Light must blink when the battery is low       |It should alter when the battery is low|
-|3.|        It must be able to perform some actions through voice recognition  |It must simultaneously dance and sing|
-|4.|    During night it must radiate sufficient amount of light so that it can be seen from far  | The toy must glow in dark|
-
+|1.| It must sing song|It should have buttons such that if we press it once then it must stat start to sing and if we press it twice then it must sing another song |
+|2.|It should alert the user when the battery is low|Light must blink when the battery is low |      
+|3.| It must be able to perform some actions through voice recognition  |It must simultaneously dance and sing|
+|4.|The toy must glow in dark|During night it must radiate sufficient amount of light so that it can be seen from far  | 
 
 
 
