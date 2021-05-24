@@ -59,5 +59,12 @@
 
 |sl no. | functions|
 |-------|----------|
+|1|Alert when low battery|
+|2|Perform actions along with voice recognition|
+|3|Glows in dark|
+|4|Sing and dance|
+## Final problem definition
+ 
+Design an interactive toy which is user friendly , portable and light weight. It must be designed in such a way that it should be semi automatic and also have a rechargeable battery for its efficient use. The volume of the toy must be within 2 cubic feet. It must work at least for 3-4 hours. The cost must also not exceed 2000 rupees.It should be able to perform actions along with voice recognition.  It should have attractive lightings and glow in dark. It should entertain children by singing dancing and alert userwhen battery is low.
 
 
