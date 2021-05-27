@@ -29,11 +29,13 @@
 
 |SI NO |Subfunctions| Means 1|Means 2|          Means 3| Means 4|
 |------|------------|----------|--------|------------|----------------------|
-|1.|glow in dark|zinc sulphide|strontium aluminate| radium belt|radium tapes| stickers|
-|2.|sing and dance |speaker|Specified leg and arm joint;
-|3.|alert user |battery|led light|
-|4.|voice recognition|aurdino|bluetooth|
-
+|1.|Dance|arms|legs|wheels|rollers|
+|2.|sing  |small speaker|bluetooth speakers|sound recorder chips|
+|3.|alert user |syrens|led light|buzzers|speakers|
+|4.|voice recognition|aurdino|bluetooth chips|alexa|microphones|
+|5.|glow in dark| radium belt|radium tapes|light detecting sensors| radium stickers|
+|6.|move forward /backward /left /right|wheels|leg joints |rollers|dc motors|
+|7.| on/off|switch|speaker|led light|
 
 FUNCTION TREE
 https://photos.app.goo.gl/sUFHTttTKSGkvWLy9
