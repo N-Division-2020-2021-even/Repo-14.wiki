@@ -30,7 +30,7 @@
 |SI NO |Subfunctions| Means 1|Means 2|          Means 3| Means 4|
 |------|------------|----------|--------|------------|----------------------|
 |1.|Dance|arms|legs|wheels|rollers|
-|2.|sing  |small speaker|bluetooth speakers|sound recorder chips|
+|2.|sing  |small speaker|bluetooth speakers|sound recorder chips|external sd card|
 |3.|alert user |syrens|led light|buzzers|speakers|
 |4.|voice recognition|aurdino|bluetooth chips|alexa|microphones|
 |5.|glow in dark| radium belt|radium tapes|light detecting sensors| radium stickers|
