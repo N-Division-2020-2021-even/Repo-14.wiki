@@ -35,7 +35,7 @@
 |4.|voice recognition|aurdino|bluetooth chips|alexa|microphones|
 |5.|glow in dark| radium belt|radium tapes|light detecting sensors| radium stickers|
 |6.|move forward /backward /left /right|wheels|leg joints |rollers|dc motors|
-|7.| on/off|switch|speaker|led light|
+|7.| on/off|buttons|switch|speaker|led light|
 
 FUNCTION TREE
 https://photos.app.goo.gl/sUFHTttTKSGkvWLy9
