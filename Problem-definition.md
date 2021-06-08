@@ -43,7 +43,7 @@
 |sl no.|constraints|
 |------|-----------|
 |1|The toy should weigh less|
-|2|Dimensions should be 2 cubic feet|
+|2|Dimensions should be as small as possible|
 |3|The toy shouldnt have any sharp edges|
 |4|The cost of the must not exceed 2000|
 |5|The battery used must be efficient|
