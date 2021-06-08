@@ -41,3 +41,5 @@ Interactive games can also improve your child’s motor skills by developing par
 |3|https://www.youtube.com/watch?v=lyWIueFI6n4|
 |4|https://www.youtube.com/watch?v=3DWkt2ur430|
 
+![](https://cdn11.bigcommerce.com/s-pkla4xn3/images/stencil/1280x1280/products/27300/253030/Intelligent-Robots-for-Kids-Dance-Music-Recording-Dialogue-Touch-Sensitive-Control-Interactive-Toy-Smart-Robotic-for__00465.1552976411.jpg?c=2)
+
