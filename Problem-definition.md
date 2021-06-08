@@ -62,7 +62,8 @@
 |1|Alert when low battery|
 |2|Perform actions along with voice recognition|
 |3|Attractive lightings|
-|4|Sing and dance|
+|4|Sing|
+|5|Show movements|
 ## Final problem definition
  
 Design an interactive toy which is user friendly , portable and light weight. It must be designed in such a way that it should be semi automatic and also have a rechargeable battery for its efficient use. The volume of the toy must be minimum. It should be able to perform actions along with voice recognition.  It should have attractive lightings . It should entertain children by singing  and alert user when battery is low.
