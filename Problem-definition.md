@@ -7,7 +7,7 @@
 
 |sl no.| Questions | Answer| Objective/Function/Constraint |
 |------|-----------|-------|-------------------------------| 
-|1|What is the expected dimension of a toy?|2 ft x 2 ft x 2 ft|Constraint|
+|1|What is the expected dimension of a toy?|Smaller the best|Constraint|
 |2|How should the toy be designed?|It should be designed in such a way that it must be a source of entertainment and also help to stimulate creativity in a child.|Function.|
 |3|What are the special care taken by us while designing the toy?|It shouldn’t contain sharp edges and also the material used shouldnt be toxic|Constraint.|
 |4|What is the special feature that u expect in your toy?|Toy must dance along with singing. Alert the user when battery is low.|Function|
