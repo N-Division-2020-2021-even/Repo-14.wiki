@@ -74,5 +74,5 @@ The above toy walks, dances, makes sounds and avoids obstacles.
 |Website|http://aibo.com|
 
 Aibo is a series of robotic dogs designed and manufactured by Sony. Sony announced a prototype Aibo in mid-1998. The first consumer model was introduced on 11 May 1999. New models were released every year until 2006. Although most models were dogs, other inspirations included lion-cubs or huskies/jack-russel terrier/bull terrier, and space explorer, and only the ERS-7 version, ERS-110/111 and ERS-1000 versions was explicitly a "robotic dog", but the 210 can also be considered a dog due to its jack-russel terrier appearance and cute puppy face.
-
 AIBO's were used extensively in education. For example, Carnegie Mellon offered an AIBO-centred robotics course covering models of perception, cognition, and action for solving problems.
+On 26 January 2006 Sony announced that it would discontinue AIBO and several other products in an effort to make the company more profitable.Sony's AIBO customer support was withdrawn gradually, with support for the final ERS-7M3 ending in March 2013.
