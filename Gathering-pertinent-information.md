@@ -47,8 +47,10 @@ Interactive games can also improve your child’s motor skills by developing par
 
 ![courtesy : aurdino.cc](https://hackster.imgix.net/uploads/attachments/365613/wechat_image_20171017095958_ebSduETFQK.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 Courtesy : aurdino.cc
+
 The above toy walks, dances, makes sounds and avoids obstacles.
-Requirements
+
+### Requirements
 
 |Components|Quantity|
 |----------|--------|
