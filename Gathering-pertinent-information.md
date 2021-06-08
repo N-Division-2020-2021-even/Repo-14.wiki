@@ -83,9 +83,10 @@ On 26 January 2006 Sony announced that it would discontinue AIBO and several oth
 ![](https://rukminim1.flixcart.com/image/416/416/jtuej680/remote-control-toy/x/g/z/miko-2-ai-based-interactive-robot-emotix-original-imafdfqndgawndmn.jpeg?q=70)
  
 ###Features
-*Teleconnection feature
-*Emotional intelligence engine
-*Directional hearing system
+
+|*Teleconnection feature|
+|*Emotional intelligence engine|
+|*Directional hearing system|
 
 
 
