@@ -85,7 +85,9 @@ On 26 January 2006 Sony announced that it would discontinue AIBO and several oth
 ###Features
 
 |Teleconnection feature|
+
 |Emotional intelligence engine|
+
 |Directional hearing system|
 
 
