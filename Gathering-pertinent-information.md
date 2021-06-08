@@ -78,10 +78,10 @@ AIBO's were used extensively in education. For example, Carnegie Mellon offered 
 On 26 January 2006 Sony announced that it would discontinue AIBO and several other products in an effort to make the company more profitable.Sony's AIBO customer support was withdrawn gradually, with support for the final ERS-7M3 ending in March 2013.
 
 
-###3
-![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSTYMhaVzxgBtPZBytvkpvoCXL_EyPr3PB0Ggg_rEpfptiWtapLAUwm3spoCVbQOWm3jUXm30KmjOw&usqp=CAc)
-credits: https://www.tatacliq.com/
+## # 3. emotix   miko 
 
+![](https://rukminim1.flixcart.com/image/416/416/jtuej680/remote-control-toy/x/g/z/miko-2-ai-based-interactive-robot-emotix-original-imafdfqndgawndmn.jpeg?q=70)
+ 
 ###Features
 *Teleconnection feature
 *Emotional intelligence engine
