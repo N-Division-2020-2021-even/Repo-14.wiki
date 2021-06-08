@@ -60,3 +60,19 @@ The above toy walks, dances, makes sounds and avoids obstacles.
 |4AA Battery holder|1|
 |Ultrasonic sensors|1|
 
+
+. Aibo robotic dog
+
+https://images.app.goo.gl/2V62YNXbJ6mrFt7Z9.jpg
+|Manufacturer|Sony Corporation|
+|-------------|-------------|
+|Inventor|SONY's Digital Creatures Lab and Toshitada Doi|
+|Country|Japan|
+|Year of creation|1999; 22 years ago|
+|Type|Dog|
+|Purpose|Entertainment|
+|Website|http://aibo.com|
+
+Aibois a series of robotic dogs designed and manufactured by Sony. Sony announced a prototype Aibo in mid-1998. The first consumer model was introduced on 11 May 1999. New models were released every year until 2006. Although most models were dogs, other inspirations included lion-cubs or huskies/jack-russel terrier/bull terrier, and space explorer, and only the ERS-7 version, ERS-110/111 and ERS-1000 versions was explicitly a "robotic dog", but the 210 can also be considered a dog due to its jack-russel terrier appearance and cute puppy face.
+
+AIBO's were used extensively in education. For example, Carnegie Mellon offered an AIBO-centred robotics course covering models of perception, cognition, and action for solving problems.
