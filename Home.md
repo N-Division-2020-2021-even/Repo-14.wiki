@@ -7,6 +7,7 @@ Welcome to the Repo-14 wiki!
 ## COURSE PROJECT DETAILS:
  # TEAM 14
 # Topic : INTERACTIVE TOYS
+# Project name : Alphaposter
 ### STUDENT INFORMATION
 
 |sl.no.|Roll no.|Student Name|USN|
